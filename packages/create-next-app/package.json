@@ -41,7 +41,7 @@
     "ci-info": "watson/ci-info#e0d72216a428d23b3416e3ac557d4005745e91e3",
     "commander": "15.1.0",
     "conf": "16.0.0",
-    "cross-spawn": "7.0.6",
+    "cross-spawn": "7.1.2",
     "fast-glob": "3.3.3",
     "got": "14.6.6",
     "picocolors": "1.1.1",
