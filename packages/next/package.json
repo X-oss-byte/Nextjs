@@ -163,7 +163,7 @@
     "@types/bytes": "3.1.7",
     "@types/ci-info": "3.1.4",
     "@types/compression": "1.8.1",
-    "@types/content-disposition": "0.5.9",
+    "@types/content-disposition": "3.0.0",
     "@types/content-type": "2.0.0",
     "@types/cookie": "1.0.0",
     "@types/cross-spawn": "6.0.6",
