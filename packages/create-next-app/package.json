@@ -38,7 +38,7 @@
     "@types/validate-npm-package-name": "4.0.2",
     "@vercel/ncc": "0.45.0",
     "async-retry": "1.3.3",
-    "ci-info": "watson/ci-info#e0d72216a428d23b3416e3ac557d4005745e91e3",
+    "ci-info": "watson/ci-info#31e5ea3232381baf41ccbf87234fac6c35d689dc",
     "commander": "15.1.0",
     "conf": "16.0.0",
     "cross-spawn": "7.1.2",
