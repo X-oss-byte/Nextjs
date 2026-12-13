@@ -29,7 +29,7 @@
     "prepublishOnly": "cd ../../ && turbo run build"
   },
   "devDependencies": {
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "dotenv": "18.0.10",
     "dotenv-expand": "13.0.0"
   }
