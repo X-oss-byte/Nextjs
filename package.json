@@ -58,12 +58,12 @@
     "update-google-fonts": "node ./scripts/update-google-fonts.js"
   },
   "devDependencies": {
-    "@babel/core": "8.1.5",
-    "@babel/eslint-parser": "8.1.5",
-    "@babel/generator": "8.1.5",
-    "@babel/parser": "8.1.5",
+    "@babel/core": "8.1.9",
+    "@babel/eslint-parser": "8.1.8",
+    "@babel/generator": "8.1.9",
+    "@babel/parser": "8.1.9",
     "@babel/plugin-proposal-object-rest-spread": "7.20.7",
-    "@babel/preset-flow": "8.1.5",
+    "@babel/preset-flow": "8.1.7",
     "@babel/preset-react": "8.1.5",
     "@edge-runtime/jest-environment": "4.0.0",
     "@fullhuman/postcss-purgecss": "9.1.0",
